@@ -1,0 +1,13 @@
+dpia_id,scope,due_date,completed_date,days_overdue,status,owner,notes
+DPIA-2026-001,Clubcard data ingestion pipeline,2026-03-15,2026-03-08,0,COMPLETE,DPO,Approved — pseudonymisation at ingest
+DPIA-2026-002,Mistral AI model API access,2026-03-22,2026-03-15,0,COMPLETE,DPO + CTO,Approved — sovereign EU instance
+DPIA-2026-003,POS data weekly aggregation,2026-04-05,2026-04-12,7,COMPLETE,DPO,Approved late — 7d overdue at W1
+DPIA-2026-004,Met Office API consumption (no PII),2026-04-12,2026-04-09,0,COMPLETE,DPO,Approved — no PII processing
+DPIA-2026-005,Manager override audit log,2026-04-19,2026-04-25,6,COMPLETE,DPO,Approved late — 6d overdue at W2
+DPIA-2026-006,Bias stratification by income quartile,2026-04-26,2026-04-30,4,COMPLETE,DPO + AI Ethics Lead,Approved late — 4d overdue at W3
+DPIA-2026-007,Live Apps Script dashboard data flow,2026-05-03,2026-05-02,0,COMPLETE,DPO,Approved on schedule
+DPIA-2026-008,Cross-region data residency check,2026-05-17,2026-05-15,0,COMPLETE,DPO,Approved on schedule
+DPIA-2026-009,Wave 1 scale-up data architecture,2026-06-07,2026-06-04,0,COMPLETE,DPO + CTO,Approved on schedule
+DPIA-2026-010,USDAW workforce data interface,2026-06-14,2026-06-12,0,COMPLETE,DPO + HR,Approved on schedule
+DPIA-2026-011,Q3 quarterly DPIA refresh — pilot KPIs,2026-06-21,2026-06-19,0,COMPLETE,DPO,Approved on schedule
+DPIA-2026-012,Pre-scale DPIA bundle (Wave 1),2026-06-28,2026-06-25,0,COMPLETE,DPO,Approved on schedule — Wave 1 cleared

@@ -1,0 +1,2 @@
+incident_id,date_detected,severity,category,description,personal_data_affected,ico_notified,resolution,days_to_resolve,owner,status
+ICO-NM-2026-001,2026-05-08,Near-miss,Misconfigured access control (internal),Engineer granted broader Bias Audit dashboard access than role required. Detected via quarterly access review. No personal data exposed externally.,No,No (did not meet 72h threshold — internal access only),Access revoked within 4h; access matrix updated; included in DPO quarterly report,1,DPO + Head of Data Science,CLOSED

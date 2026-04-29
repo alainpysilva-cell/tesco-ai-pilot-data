@@ -1,0 +1,41 @@
+store_id,store_format,segment_tier,region,clubcard_active_hh,pct_upmarket,pct_affluent,pct_mid_market,pct_less_affluent,pct_convenience,pct_healthy
+TSC-1001,Superstore,Mainstream,London,8090,0.129,0.117,0.437,0.159,0.109,0.049
+TSC-1002,Extra,Mainstream,South East,10707,0.107,0.109,0.393,0.232,0.114,0.045
+TSC-1003,Superstore,Mainstream,East of England,8298,0.089,0.103,0.423,0.203,0.123,0.059
+TSC-1004,Express,Premium,South West,2759,0.141,0.138,0.341,0.165,0.123,0.092
+TSC-1005,Metro,Value,West Midlands,4639,0.005,0.091,0.336,0.19,0.172,0.206
+TSC-1006,Metro,Mainstream,East Midlands,3705,0.102,0.12,0.464,0.146,0.118,0.05
+TSC-1007,Metro,Mainstream,Yorkshire,3702,0.121,0.1,0.429,0.167,0.14,0.043
+TSC-1008,Superstore,Premium,North West,7889,0.216,0.113,0.337,0.159,0.081,0.094
+TSC-1009,Extra,Mainstream,North East,12823,0.066,0.133,0.468,0.202,0.07,0.061
+TSC-1010,Express,Value,London,2302,0.056,0.076,0.18,0.255,0.212,0.221
+TSC-1011,Superstore,Value,South East,6705,0.049,0.085,0.264,0.316,0.162,0.124
+TSC-1012,Metro,Premium,East of England,4197,0.151,0.151,0.324,0.175,0.11,0.089
+TSC-1013,Metro,Value,South West,4696,0.034,0.077,0.306,0.232,0.219,0.132
+TSC-1014,Superstore,Premium,West Midlands,7460,0.15,0.12,0.389,0.175,0.087,0.079
+TSC-1015,Superstore,Mainstream,East Midlands,7449,0.093,0.084,0.47,0.225,0.113,0.015
+TSC-1016,Express,Premium,Yorkshire,2225,0.144,0.127,0.325,0.187,0.112,0.105
+TSC-1017,Express,Mainstream,North West,2808,0.103,0.117,0.392,0.185,0.105,0.098
+TSC-1018,Metro,Mainstream,North East,4479,0.086,0.115,0.447,0.181,0.108,0.063
+TSC-1019,Superstore,Value,London,7337,0.029,0.075,0.319,0.215,0.17,0.192
+TSC-1020,Metro,Value,South East,5180,0.03,0.044,0.289,0.292,0.177,0.168
+TSC-1021,Superstore,Premium,East of England,8803,0.168,0.12,0.343,0.188,0.092,0.089
+TSC-1022,Metro,Value,South West,4539,0.055,0.056,0.256,0.25,0.187,0.196
+TSC-1023,Express,Value,West Midlands,2598,0.051,0.114,0.304,0.234,0.124,0.173
+TSC-1024,Metro,Premium,East Midlands,3856,0.124,0.179,0.335,0.143,0.13,0.089
+TSC-1025,Superstore,Mainstream,Yorkshire,7341,0.107,0.107,0.385,0.209,0.135,0.057
+TSC-1026,Superstore,Premium,North West,7739,0.186,0.155,0.384,0.114,0.083,0.078
+TSC-1027,Express,Mainstream,North East,2579,0.104,0.09,0.453,0.167,0.092,0.094
+TSC-1028,Express,Mainstream,London,2297,0.145,0.089,0.368,0.2,0.121,0.077
+TSC-1029,Extra,Mainstream,South East,9662,0.113,0.07,0.397,0.221,0.121,0.078
+TSC-1030,Extra,Premium,East of England,12006,0.178,0.143,0.325,0.163,0.089,0.102
+TSC-1031,Express,Mainstream,South West,2497,0.115,0.106,0.384,0.18,0.131,0.084
+TSC-1032,Metro,Premium,West Midlands,4065,0.201,0.146,0.329,0.169,0.12,0.035
+TSC-1033,Extra,Mainstream,East Midlands,12316,0.109,0.102,0.469,0.145,0.101,0.074
+TSC-1034,Extra,Premium,Yorkshire,12201,0.159,0.154,0.365,0.215,0.066,0.041
+TSC-1035,Superstore,Value,North West,8816,0.062,0.075,0.256,0.262,0.182,0.163
+TSC-1036,Superstore,Mainstream,North East,9005,0.094,0.08,0.453,0.185,0.103,0.085
+TSC-1037,Superstore,Premium,London,8811,0.15,0.171,0.328,0.183,0.093,0.075
+TSC-1038,Superstore,Mainstream,South East,8628,0.11,0.086,0.441,0.174,0.094,0.095
+TSC-1039,Extra,Value,East of England,12464,0.023,0.092,0.249,0.26,0.182,0.194
+TSC-1040,Extra,Mainstream,South West,12578,0.099,0.124,0.414,0.211,0.076,0.076

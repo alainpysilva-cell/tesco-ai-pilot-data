@@ -1,0 +1,13 @@
+week,week_start,mean_temp_c,temp_anomaly_vs_lta_c,rainfall_mm,rainfall_anomaly_pct,sunshine_hours,description,source
+1,2024-04-01,9.2,1.1,31.2,42.5,31.5,"Cool, wet start",Met Office Monthly Weather Reports Apr-Jul 2024
+2,2024-04-08,8.8,0.7,28.4,29.7,28.0,"Cool, showers",Met Office Monthly Weather Reports Apr-Jul 2024
+3,2024-04-15,9.7,1.6,18.5,-15.5,42.3,"Mild, brighter",Met Office Monthly Weather Reports Apr-Jul 2024
+4,2024-04-22,10.4,2.3,14.2,-35.2,45.8,"Mild, settled",Met Office Monthly Weather Reports Apr-Jul 2024
+5,2024-04-29,11.6,3.5,15.8,-27.9,39.7,Warming,Met Office Monthly Weather Reports Apr-Jul 2024
+6,2024-05-06,12.8,1.8,7.9,-54.6,52.4,"Warm, dry",Met Office Monthly Weather Reports Apr-Jul 2024
+7,2024-05-13,13.6,2.6,9.3,-46.6,48.6,"Warm, marine HW",Met Office Monthly Weather Reports Apr-Jul 2024
+8,2024-05-20,13.4,2.4,16.7,-4.0,35.2,"Warm, cloudy",Met Office Monthly Weather Reports Apr-Jul 2024
+9,2024-05-27,12.9,1.9,21.4,23.0,31.9,"Mild, showers",Met Office Monthly Weather Reports Apr-Jul 2024
+10,2024-06-03,13.2,-0.4,10.5,-39.7,41.6,"Mild, drier",Met Office Monthly Weather Reports Apr-Jul 2024
+11,2024-06-10,13.7,0.1,8.8,-49.4,44.3,"Mild, sunny",Met Office Monthly Weather Reports Apr-Jul 2024
+12,2024-06-17,14.4,0.8,12.1,-30.5,47.0,Pleasant,Met Office Monthly Weather Reports Apr-Jul 2024
